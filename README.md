@@ -1,10 +1,3 @@
-# CryptoGPT
-https://x.com/CryptoGPTAISol
-**CryptoGPT** is a small, hackable utility that fetches crypto price data, computes indicators (RSI, MACD, EMAs), emits **prediction signals**, and lets you do quick **backtests** — all from a simple CLI.
-
-> ⚠️ **Not financial advice.** For research and educational use only.
-
----
 
 ## Features
 
